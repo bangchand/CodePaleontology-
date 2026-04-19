@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Special+Elite&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+@theme {
+  --font-mono: "Courier Prime", monospace;
+  --font-elite: "Special Elite", cursive;
+  --font-serif: "Playfair Display", serif;
+}
+
+:root {
+  background-color: #0a0a0a;
+  color: #d1d1d1;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-mono);
+  overflow-x: hidden;
+  background: radial-gradient(circle at 50% 40%, #1a1a1a 0%, #050505 100%);
+}
+
+.noise-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.1;
+  background-image: repeating-linear-gradient(0deg, #000, #000 1px, transparent 1px, transparent 2px);
+  z-index: 5;
+}
+
+.vignette {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  box-shadow: inset 0 0 150px rgba(0, 0, 0, 0.9);
+  pointer-events: none;
+  z-index: 50;
+}
+
+.case-file-shadow {
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.8), 20px 20px 0px #141414;
+}
+
+.red-stamp {
+  border: 4px solid #b91c1c; /* red-700ish */
+  color: #b91c1c;
+  padding: 0.5rem;
+  transform: rotate(-15deg);
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  opacity: 0.3;
+}
